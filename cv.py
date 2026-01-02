@@ -68,5 +68,5 @@ def main():
     
     display_image(image_np)
     
-if __name__ == "__main__":
-    main() 
+if __name__ == "__main__": # Entry point
+    main()
